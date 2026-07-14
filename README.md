@@ -35,8 +35,8 @@ Mỗi bài lab được đặt trong một thư mục riêng biệt với mã ng
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/ten-repo-cua-ban.git
-cd ten-repo-cua-ban
+git clone https://github.com/username/Applied-Cryptography-Labs.git
+cd Applied-Cryptography-Labs
 
 # 2. Tạo thư mục build
 mkdir build
