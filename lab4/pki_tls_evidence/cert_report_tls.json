@@ -1,0 +1,24 @@
+{
+    "is_currently_valid": true,
+    "issuer": "CN=ZeroSSL ECC DV SSL CA 2,O=ZeroSSL GmbH,C=AT",
+    "key_usage": [
+        "Digital Signature"
+    ],
+    "not_after": "Sep 13 23:59:59 2026 GMT",
+    "not_before": "Jun 15 00:00:00 2026 GMT",
+    "public_key_algorithm": "id-ecPublicKey",
+    "public_key_params": "EC / ECDSA capable",
+    "serial_number": "6EDCCB5D71990B5A60FF077B42C59966",
+    "sha1_fingerprint": "2A:9A:B6:BE:5F:CD:CF:76:8C:53:F2:62:6A:F9:66:A2:12:AB:D4:95",
+    "sha256_fingerprint": "FF:02:46:43:1C:52:1E:9C:E8:D1:D2:EC:A5:E1:2E:49:EB:15:53:8B:0A:7E:97:AF:A1:1B:1A:D6:6B:A7:B8:75",
+    "signature_algorithm": "ecdsa-with-SHA256",
+    "signature_valid": true,
+    "subject": "CN=kesug.com",
+    "subject_alt_names": [
+        "kesug.com",
+        "*.kesug.com"
+    ],
+    "tbs_integrity_valid": true,
+    "validation_error": "",
+    "version": "3"
+}

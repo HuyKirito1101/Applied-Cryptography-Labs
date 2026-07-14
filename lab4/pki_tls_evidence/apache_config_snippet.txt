@@ -1,0 +1,43 @@
+#
+# httpd-ssl.conf - HTTPS/TLS configuration for Apache24
+# Domain: giahuy1101.kesug.com
+#
+
+Listen 443
+
+SSLPassPhraseDialog builtin
+
+SSLSessionCache "shmcb:${SRVROOT}/logs/ssl_scache(512000)"
+SSLSessionCacheTimeout 300
+
+SSLProtocol -all +TLSv1.2 +TLSv1.3
+
+# TLS 1.2 cipher suites for ECDSA certificate
+SSLCipherSuite SSL ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-ECDSA-CHACHA20-POLY1305
+
+# TLS 1.3 cipher suites
+SSLCipherSuite TLSv1.3 TLS_AES_256_GCM_SHA384:TLS_AES_128_GCM_SHA256:TLS_CHACHA20_POLY1305_SHA256
+
+SSLHonorCipherOrder off
+
+<VirtualHost *:443>
+    DocumentRoot "${SRVROOT}/htdocs"
+    ServerName giahuy1101.kesug.com
+    ServerAdmin you@example.com
+
+    SSLEngine on
+
+    SSLCertificateFile "${SRVROOT}/conf/ssl/certificate.crt"
+    SSLCertificateKeyFile "${SRVROOT}/conf/ssl/ec-private-key.pem"
+    SSLCertificateChainFile "${SRVROOT}/conf/ssl/ca_bundle.crt"
+
+    <Directory "${SRVROOT}/htdocs">
+        Options Indexes Includes FollowSymLinks
+        AllowOverride AuthConfig Limit FileInfo
+        Require all granted
+    </Directory>
+
+    CustomLog "${SRVROOT}/logs/ssl_request.log" "%t %h %{SSL_PROTOCOL}x %{SSL_CIPHER}x \"%r\" %b"
+    ErrorLog "${SRVROOT}/logs/error_log"
+    TransferLog "${SRVROOT}/logs/access_log"
+</VirtualHost>

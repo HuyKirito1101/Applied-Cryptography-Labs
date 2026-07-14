@@ -1,0 +1,9 @@
+OpenSSL 4.0.0 14 Apr 2026 (Library: OpenSSL 4.0.0 14 Apr 2026)
+built on: Sat Jun  6 01:23:50 2026 UTC
+platform: mingw64
+options:  bn(64,64)
+compiler: gcc -m64 -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_MT -DNDEBUG
+OPENSSLDIR: "D:/cryptolibrary/ssl"
+MODULESDIR: "D:/cryptolibrary/lib64/ossl-modules"
+Seeding source: os-specific
+CPUINFO: OPENSSL_ia32cap=0x7ffaf3bfffebffff:0x18c05fcef3bfa7eb:0x00000000fc100510:0x0000000000000000:0x0000000000000000

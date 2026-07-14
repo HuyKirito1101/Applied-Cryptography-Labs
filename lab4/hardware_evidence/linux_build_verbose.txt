@@ -1,0 +1,42 @@
+Change Dir: '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+/usr/bin/cmake -S/home/kali/Desktop/REPORT_5_LAB/lab4/lab4 -B/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux//CMakeFiles/progress.marks
+/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+/usr/bin/gmake  -f CMakeFiles/hashtool.dir/build.make CMakeFiles/hashtool.dir/depend
+gmake[2]: Entering directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+cd /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/kali/Desktop/REPORT_5_LAB/lab4/lab4 /home/kali/Desktop/REPORT_5_LAB/lab4/lab4 /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/DependInfo.cmake "--color=" hashtool
+Dependencies file "CMakeFiles/hashtool.dir/CertificateAnalyzer.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/CustomSHA256Extend.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashBenchmarker.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashConfig.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashEngine.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashValidator.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/MD5CollisionDemo.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/NegativeTests.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/main.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/link.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target hashtool
+gmake[2]: Leaving directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+/usr/bin/gmake  -f CMakeFiles/hashtool.dir/build.make CMakeFiles/hashtool.dir/build
+gmake[2]: Entering directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+gmake[2]: Nothing to be done for 'CMakeFiles/hashtool.dir/build'.
+gmake[2]: Leaving directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+[ 83%] Built target hashtool
+/usr/bin/gmake  -f CMakeFiles/unit_tests.dir/build.make CMakeFiles/unit_tests.dir/depend
+gmake[2]: Entering directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+cd /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/kali/Desktop/REPORT_5_LAB/lab4/lab4 /home/kali/Desktop/REPORT_5_LAB/lab4/lab4 /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/unit_tests.dir/DependInfo.cmake "--color=" unit_tests
+Dependencies file "CMakeFiles/unit_tests.dir/tests/unit_tests.cpp.o.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/unit_tests.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/unit_tests.dir/link.d" is newer than depends file "/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles/unit_tests.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target unit_tests
+gmake[2]: Leaving directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+/usr/bin/gmake  -f CMakeFiles/unit_tests.dir/build.make CMakeFiles/unit_tests.dir/build
+gmake[2]: Entering directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+gmake[2]: Nothing to be done for 'CMakeFiles/unit_tests.dir/build'.
+gmake[2]: Leaving directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+[100%] Built target unit_tests
+gmake[1]: Leaving directory '/home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux'
+/usr/bin/cmake -E cmake_progress_start /home/kali/Desktop/REPORT_5_LAB/lab4/lab4/build_linux/CMakeFiles 0
+

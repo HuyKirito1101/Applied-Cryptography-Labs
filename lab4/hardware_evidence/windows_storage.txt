@@ -1,0 +1,6 @@
+
+FriendlyName                        MediaType         Size
+------------                        ---------         ----
+NVMe WDC PC SN530 SDBPNPZ-512G-1114 SSD       512110190592
+
+

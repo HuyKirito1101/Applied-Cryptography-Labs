@@ -1,0 +1,19 @@
+
+=== X.509 Certificate Analysis ===
+Subject: CN=kesug.com
+Issuer: CN=ZeroSSL ECC DV SSL CA 2,O=ZeroSSL GmbH,C=AT
+Serial Number: 6EDCCB5D71990B5A60FF077B42C59966
+Version: 3
+Not Before: Jun 15 00:00:00 2026 GMT
+Not After: Sep 13 23:59:59 2026 GMT
+Currently Valid: yes
+Signature Algorithm: ecdsa-with-SHA256
+Public Key Algorithm: id-ecPublicKey
+Public Key Parameters: EC / ECDSA capable
+Key Usage: Digital Signature
+Subject Alternative Names: kesug.com, *.kesug.com
+SHA1 Fingerprint: 2A:9A:B6:BE:5F:CD:CF:76:8C:53:F2:62:6A:F9:66:A2:12:AB:D4:95
+SHA256 Fingerprint: FF:02:46:43:1C:52:1E:9C:E8:D1:D2:EC:A5:E1:2E:49:EB:15:53:8B:0A:7E:97:AF:A1:1B:1A:D6:6B:A7:B8:75
+Signature Valid / TBS Valid: signature valid
+
+Certificate report saved to: ../pki_tls_evidence/cert_report_tls.json

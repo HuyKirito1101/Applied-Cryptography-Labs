@@ -1,0 +1,158 @@
+Connecting to 127.0.0.1
+depth=1 C=AT, O=ZeroSSL GmbH, CN=ZeroSSL ECC DV SSL CA 2
+verify error:num=20:unable to get local issuer certificate
+verify return:1
+depth=0 CN=giahuy1101.kesug.com
+verify return:1
+CONNECTED(0000019C)
+---
+Certificate chain
+ 0 s:CN=giahuy1101.kesug.com
+   i:C=AT, O=ZeroSSL GmbH, CN=ZeroSSL ECC DV SSL CA 2
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Jun 19 00:00:00 2026 GMT; NotAfter: Sep 17 23:59:59 2026 GMT
+-----BEGIN CERTIFICATE-----
+MIIDiTCCAy+gAwIBAgIQZI2uF46x2Mb+CHxt8mGESDAKBggqhkjOPQQDAjBGMQsw
+CQYDVQQGEwJBVDEVMBMGA1UEChMMWmVyb1NTTCBHbWJIMSAwHgYDVQQDExdaZXJv
+U1NMIEVDQyBEViBTU0wgQ0EgMjAeFw0yNjA2MTkwMDAwMDBaFw0yNjA5MTcyMzU5
+NTlaMB8xHTAbBgNVBAMTFGdpYWh1eTExMDEua2VzdWcuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAEkrBNOQtjjiX3E5uaM9PBHITB5s0NdgU7SrvByTFSnQO7
+U6IAl2teu9Z8p5HYSHmJy3pZzdt1jscTFAgbGVOKs6OCAiQwggIgMB8GA1UdIwQY
+MBaAFJRFn9pRR3HVc66sHasIchJtrXxiMB0GA1UdDgQWBBQk2j4G3dXmXujQ5jBH
+3HIB7+QnSzAOBgNVHQ8BAf8EBAMCB4AwDAYDVR0TAQH/BAIwADATBgNVHSUEDDAK
+BggrBgEFBQcDATATBgNVHSAEDDAKMAgGBmeBDAECATBuBggrBgEFBQcBAQRiMGAw
+OQYIKwYBBQUHMAKGLWh0dHA6Ly9jcnQuc2VjdGlnby5jb20vWmVyb1NTTEVDQ0RW
+U1NMQ0EyLmNydDAjBggrBgEFBQcwAYYXaHR0cDovL29jc3Auc2VjdGlnby5jb20w
+ggEDBgorBgEEAdZ5AgQCBIH0BIHxAO8AdQDXbX0Q0af1d8LH6V/XAL/5gskzWmXh
+0LMBcxfAyMVpdwAAAZ7fhgJRAAAEAwBGMEQCIHYB9Kv1JUV+qcZVdfRJC/2Bh79O
+GlTscGNarEXBFq4AAiAyadPOEk+xKAAq1xXOKlN06HUQBOu2qPg0Q/gxE95V2gB2
+AMijxH/Hs625NWsBP2p6Em3jOk5DpcZG+ZetOXWZHc+aAAABnt+GAYYAAAQDAEcw
+RQIhAMjNwVlXPUph+mlNJi5knVEBn9URU0y+tMDBLwlHWobcAiBCn6TnuoqAazw7
+/8l+YCIYOYIcDDO0OCmTn9dXO8xEBzAfBgNVHREEGDAWghRnaWFodXkxMTAxLmtl
+c3VnLmNvbTAKBggqhkjOPQQDAgNIADBFAiAoo7AWHp3Xlx72ThZtvVWpv5YJJYFg
+e39Gf2Psocrf7QIhALmbrEZLxIKOpHd7g9wOcTGNzvKzqW84l50FszzjzDwt
+-----END CERTIFICATE-----
+ 1 s:C=AT, O=ZeroSSL GmbH, CN=ZeroSSL ECC DV SSL CA 2
+   i:C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication Root E46
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Sep 24 00:00:00 2025 GMT; NotAfter: Sep 23 23:59:59 2035 GMT
+-----BEGIN CERTIFICATE-----
+MIIDNTCCArugAwIBAgIRAMThxbsA8CePNHvk+F1j/MowCgYIKoZIzj0EAwMwXzEL
+MAkGA1UEBhMCR0IxGDAWBgNVBAoTD1NlY3RpZ28gTGltaXRlZDE2MDQGA1UEAxMt
+U2VjdGlnbyBQdWJsaWMgU2VydmVyIEF1dGhlbnRpY2F0aW9uIFJvb3QgRTQ2MB4X
+DTI1MDkyNDAwMDAwMFoXDTM1MDkyMzIzNTk1OVowRjELMAkGA1UEBhMCQVQxFTAT
+BgNVBAoTDFplcm9TU0wgR21iSDEgMB4GA1UEAxMXWmVyb1NTTCBFQ0MgRFYgU1NM
+IENBIDIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAATjn4qR1IOXAceCMsej8Qyr
+4PrFw+PwjPm2vrAfijBj4u2C++Y3pZqpeLi1z05b2owKKJzQk1AtL+m1fEoFeDka
+o4IBbzCCAWswHwYDVR0jBBgwFoAU0SLaTFnxS18mOKqd1u7rDcP7qWEwHQYDVR0O
+BBYEFJRFn9pRR3HVc66sHasIchJtrXxiMA4GA1UdDwEB/wQEAwIBhjASBgNVHRMB
+Af8ECDAGAQH/AgEAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMBMGA1UdIAQMMAowCAYG
+Z4EMAQIBMFQGA1UdHwRNMEswSaBHoEWGQ2h0dHA6Ly9jcmwuc2VjdGlnby5jb20v
+U2VjdGlnb1B1YmxpY1NlcnZlckF1dGhlbnRpY2F0aW9uUm9vdEU0Ni5jcmwwgYQG
+CCsGAQUFBwEBBHgwdjBPBggrBgEFBQcwAoZDaHR0cDovL2NydC5zZWN0aWdvLmNv
+bS9TZWN0aWdvUHVibGljU2VydmVyQXV0aGVudGljYXRpb25Sb290RTQ2LnA3YzAj
+BggrBgEFBQcwAYYXaHR0cDovL29jc3Auc2VjdGlnby5jb20wCgYIKoZIzj0EAwMD
+aAAwZQIwXKxxvuUkvPftBuaOFx73U3FxmFtKxP1Fd/+8Jq/ut2XgDrJ1vEUDdJb3
+iSDXVe9AAjEA8iUwhrRHdZrIWqfgGmDMBbuXRZ4GoQbLpwxgcPhKo3OZR7SecTp4
+juWAOpuawM2n
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN=giahuy1101.kesug.com
+issuer=C=AT, O=ZeroSSL GmbH, CN=ZeroSSL ECC DV SSL CA 2
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ecdsa_secp256r1_sha256
+Negotiated TLS1.3 group: X25519MLKEM768
+---
+SSL handshake has read 3201 bytes and written 1639 bytes
+Verification error: unable to get local issuer certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 256 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 20 (unable to get local issuer certificate)
+---
+ECH: NOT CONFIGURED: -103
+---
+DONE
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 8E188B7502E62E7C583ADA3550A1F20BC14E2F58B17454AEA730D76EEEBBD65F
+    Session-ID-ctx: 
+    Resumption PSK: 6315B1101234BFEBA774F711283255614BC5E80FB73E3C660BA426785872193F3A5D22372E646F33DE9ECA4F2ED1D8A5
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 58 56 3b c3 cf 5c 14 29-ac f6 cb a3 e7 42 fb 65   XV;..\.).....B.e
+    0010 - 83 fc 81 99 56 35 e6 c4-32 ef 95 10 ca 0d 38 d4   ....V5..2.....8.
+    0020 - b8 99 74 76 bd c0 af d2-19 0e a5 84 59 b6 9c 22   ..tv........Y.."
+    0030 - 65 11 0f c6 1e 99 f2 c9-89 61 f1 cf 6c 1d f9 91   e........a..l...
+    0040 - 99 29 23 f5 9d 1c 76 5d-1f 43 2e 63 4c 4f ff 64   .)#...v].C.cLO.d
+    0050 - 68 96 61 ba 69 fa 3e b3-db 57 05 18 2f 59 84 19   h.a.i.>..W../Y..
+    0060 - ae 40 f1 19 1c 7a a6 6b-57 6a 3c ee 61 38 96 00   .@...z.kWj<.a8..
+    0070 - 55 a8 90 be 53 f1 5e ac-e9 4c 6a de b4 6b e1 84   U...S.^..Lj..k..
+    0080 - ec 6a 1d 92 58 29 6b 3c-15 fa f4 2d ec a0 f2 7e   .j..X)k<...-...~
+    0090 - 16 05 02 ed 0c 69 74 53-81 6b ef f6 a3 63 f6 62   .....itS.k...c.b
+    00a0 - e9 84 06 d9 ea cc bf 67-a9 f0 8b 6d 1a a4 72 c8   .......g...m..r.
+    00b0 - f5 48 c6 a7 6e e7 6d a1-2b 5e 53 90 8d a7 89 96   .H..n.m.+^S.....
+    00c0 - ed cc 54 3a 4d fd 86 8d-3a ad ec 76 5c 9f 5a e4   ..T:M...:..v\.Z.
+    00d0 - ee ec 98 2d 4c cc 71 c2-85 60 e6 af e3 0e 02 3f   ...-L.q..`.....?
+    00e0 - cf 93 d9 67 16 e5 da 10-ed 63 25 77 a2 3a df 38   ...g.....c%w.:.8
+    00f0 - ea fc ba 1b 31 c6 36 db-f7 65 2a dc e8 15 a4 be   ....1.6..e*.....
+
+    Start Time: 1781974094
+    Timeout   : 7200 (sec)
+    Verify return code: 20 (unable to get local issuer certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 656BEA97CD6D3C595764C50414347D1393F92C42C281BD9BE7B3128B14FD142A
+    Session-ID-ctx: 
+    Resumption PSK: 79CEB4F5B3E919AB18D532E5C280CD7EA47EBFFCDCDC3C3CDD491AB36176B1F324D765BECC6B881830BC2AE47E9C040E
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 58 56 3b c3 cf 5c 14 29-ac f6 cb a3 e7 42 fb 65   XV;..\.).....B.e
+    0010 - 36 1b c7 0d 47 25 94 9b-f8 31 b3 72 e9 de ea 04   6...G%...1.r....
+    0020 - 7d 59 e0 9e 29 7b 6e 9c-b5 90 b4 8f 53 07 d3 d4   }Y..){n.....S...
+    0030 - 1c 2f bf 40 3c 2c e7 05-27 6d ef ff 36 da 5e c7   ./.@<,..'m..6.^.
+    0040 - 5e 2c 51 a3 8f cd 3e 5b-b4 c4 51 5d c2 1a bc b4   ^,Q...>[..Q]....
+    0050 - a2 ea 40 c8 06 d5 06 7a-6c 13 94 21 c3 0b a8 d5   ..@....zl..!....
+    0060 - b2 cc 83 4b 74 ad 0d 5c-c0 e1 77 f7 6e ad 38 b8   ...Kt..\..w.n.8.
+    0070 - 91 8a 0c e7 fb de 2c 62-fb 62 01 4e 6d 3d 56 30   ......,b.b.Nm=V0
+    0080 - 71 34 25 f2 ce 4a 0f f7-07 f2 25 4b ab d5 31 ad   q4%..J....%K..1.
+    0090 - 7c 0c ce e6 5a 2f 8f 8d-4a 59 11 52 d9 8b 4b 73   |...Z/..JY.R..Ks
+    00a0 - fc c4 8a d5 eb 01 a6 b8-cc 36 a2 da d3 32 68 f8   .........6...2h.
+    00b0 - a8 c7 28 59 36 93 49 b1-78 eb c9 66 9b 8a dc bd   ..(Y6.I.x..f....
+    00c0 - 00 96 8c ca 2d 61 b0 d5-50 c3 0d 90 80 88 6a 2c   ....-a..P.....j,
+    00d0 - 6a 8b 1e 6b 37 60 05 31-e2 2c 63 f0 f4 1e 04 ab   j..k7`.1.,c.....
+    00e0 - 70 89 44 22 20 2d 37 56-2f 5a c0 21 bb dc f0 73   p.D" -7V/Z.!...s
+    00f0 - 7c 5b b9 3d 63 b3 5b b7-8f 92 97 a0 ad 92 ac 74   |[.=c.[........t
+
+    Start Time: 1781974094
+    Timeout   : 7200 (sec)
+    Verify return code: 20 (unable to get local issuer certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK

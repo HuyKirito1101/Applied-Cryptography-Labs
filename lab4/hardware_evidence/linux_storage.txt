@@ -1,0 +1,2 @@
+NAME MODEL             SIZE ROTA TYPE TRAN
+sda  VMware Virtual S 80.1G    1 disk spi

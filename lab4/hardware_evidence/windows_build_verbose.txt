@@ -1,0 +1,40 @@
+Change Dir: 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/mingw64/bin/mingw32-make.exe -f Makefile
+"C:\Program Files\CMake\bin\cmake.exe" -SD:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4 -BD:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build --check-build-system CMakeFiles\Makefile.cmake 0
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_progress_start D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build\CMakeFiles D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build\\CMakeFiles\progress.marks
+D:/mingw64/bin/mingw32-make.exe  -f CMakeFiles\Makefile2 all
+mingw32-make[1]: Entering directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+D:/mingw64/bin/mingw32-make.exe  -f CMakeFiles\hashtool.dir\build.make CMakeFiles/hashtool.dir/depend
+mingw32-make[2]: Entering directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_depends "MinGW Makefiles" D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4 D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4 D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build\CMakeFiles\hashtool.dir\DependInfo.cmake "--color=" hashtool
+Dependencies file "CMakeFiles/hashtool.dir/CertificateAnalyzer.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/CustomSHA256Extend.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashBenchmarker.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashConfig.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashEngine.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/HashValidator.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/MD5CollisionDemo.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/NegativeTests.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Dependencies file "CMakeFiles/hashtool.dir/main.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/hashtool.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target hashtool
+mingw32-make[2]: Leaving directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+D:/mingw64/bin/mingw32-make.exe  -f CMakeFiles\hashtool.dir\build.make CMakeFiles/hashtool.dir/build
+mingw32-make[2]: Entering directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+mingw32-make[2]: Nothing to be done for 'CMakeFiles/hashtool.dir/build'.
+mingw32-make[2]: Leaving directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+[ 83%] Built target hashtool
+D:/mingw64/bin/mingw32-make.exe  -f CMakeFiles\unit_tests.dir\build.make CMakeFiles/unit_tests.dir/depend
+mingw32-make[2]: Entering directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_depends "MinGW Makefiles" D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4 D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4 D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build\CMakeFiles\unit_tests.dir\DependInfo.cmake "--color=" unit_tests
+Dependencies file "CMakeFiles/unit_tests.dir/tests/unit_tests.cpp.obj.d" is newer than depends file "D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build/CMakeFiles/unit_tests.dir/compiler_depend.internal".
+Consolidate compiler generated dependencies of target unit_tests
+mingw32-make[2]: Leaving directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+D:/mingw64/bin/mingw32-make.exe  -f CMakeFiles\unit_tests.dir\build.make CMakeFiles/unit_tests.dir/build
+mingw32-make[2]: Entering directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+mingw32-make[2]: Nothing to be done for 'CMakeFiles/unit_tests.dir/build'.
+mingw32-make[2]: Leaving directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+[100%] Built target unit_tests
+mingw32-make[1]: Leaving directory 'D:/Documents/DAIHOC/MMUD/REPORT_5_LAB/lab4/lab4/build'
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_progress_start D:\Documents\DAIHOC\MMUD\REPORT_5_LAB\lab4\lab4\build\CMakeFiles 0
+

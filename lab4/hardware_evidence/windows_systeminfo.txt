@@ -1,0 +1,77 @@
+
+Host Name:                 DESKTOP-DMMMP14
+OS Name:                   Microsoft Windows 10 Home Single Language
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          minhkhuyen779@gmail.com
+Registered Organization:   N/A
+Product ID:                00327-60000-00000-AA528
+Original Install Date:     10/12/2025, 2:03:53 PM
+System Boot Time:          6/6/2026, 9:10:47 PM
+System Manufacturer:       Acer
+System Model:              Nitro AN515-57
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 141 Stepping 1 GenuineIntel ~2304 Mhz
+BIOS Version:              Insyde Corp. V1.20, 7/6/2023
+Windows Directory:         C:\WINDOWS
+System Directory:          C:\WINDOWS\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+07:00) Bangkok, Hanoi, Jakarta
+Total Physical Memory:     16,163 MB
+Available Physical Memory: 6,270 MB
+Virtual Memory: Max Size:  32,547 MB
+Virtual Memory: Available: 19,437 MB
+Virtual Memory: In Use:    13,110 MB
+Page File Location(s):     D:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-DMMMP14
+Hotfix(s):                 11 Hotfix(s) Installed.
+                           [01]: KB5066130
+                           [02]: KB5064399
+                           [03]: KB5011048
+                           [04]: KB5015684
+                           [05]: KB5072653
+                           [06]: KB5071959
+                           [07]: KB5014032
+                           [08]: KB5032907
+                           [09]: KB5063979
+                           [10]: KB5066790
+                           [11]: KB5071982
+Network Card(s):           5 NIC(s) Installed.
+                           [01]: Killer E2600 Gigabit Ethernet Controller
+                                 Connection Name: Ethernet
+                                 Status:          Media disconnected
+                           [02]: Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW)
+                                 Connection Name: Wi-Fi
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.1.1
+                                 IP address(es)
+                                 [01]: 192.168.1.12
+                                 [02]: fe80::989e:507b:cbc:3da5
+                                 [03]: 2405:4802:6ad7:44d0:fd60:d7e2:4c76:75c6
+                                 [04]: 2405:4802:6ad7:44d0:558e:b612:f7c0:2bb5
+                           [03]: Bluetooth Device (Personal Area Network)
+                                 Connection Name: Bluetooth Network Connection
+                                 Status:          Media disconnected
+                           [04]: VMware Virtual Ethernet Adapter for VMnet0
+                                 Connection Name: VMware Network Adapter VMnet0
+                                 DHCP Enabled:    No
+                                 IP address(es)
+                                 [01]: 192.168.8.1
+                                 [02]: fe80::6415:c6ab:3cbb:d7ac
+                           [05]: VMware Virtual Ethernet Adapter for VMnet3
+                                 Connection Name: VMware Network Adapter VMnet3
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.3.254
+                                 IP address(es)
+                                 [01]: 192.168.3.1
+                                 [02]: fe80::125e:d171:11a2:c06d
+Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
+                           Virtualization Enabled In Firmware: Yes
+                           Second Level Address Translation: Yes
+                           Data Execution Prevention Available: Yes
